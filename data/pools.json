@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T06:38:22.347Z",
+  "generated": "2026-12-04T17:47:35.628Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-03",
+  "nextScrapeDate": "2026-12-05",
   "count": 100,
   "pools": [
     {
@@ -4044,24 +4044,24 @@
           [
             "13:00",
             "14:00",
-            "public"
+            "lane"
           ],
           [
             "15:00",
             "15:55",
-            "public"
+            "lane"
           ]
         ],
         "tue": [
           [
             "06:30",
             "09:25",
-            "public"
+            "lane"
           ],
           [
             "12:00",
             "12:55",
-            "public"
+            "lane"
           ],
           [
             "16:00",
@@ -4071,31 +4071,31 @@
           [
             "20:00",
             "20:55",
-            "public"
+            "lane"
           ]
         ],
         "wed": [
           [
             "13:00",
             "14:00",
-            "public"
+            "lane"
           ],
           [
             "15:00",
             "15:55",
-            "public"
+            "lane"
           ]
         ],
         "thu": [
           [
             "06:30",
             "09:25",
-            "public"
+            "lane"
           ],
           [
             "12:00",
             "12:55",
-            "public"
+            "lane"
           ],
           [
             "16:00",
@@ -4105,14 +4105,14 @@
           [
             "20:00",
             "20:55",
-            "public"
+            "lane"
           ]
         ],
         "fri": [
           [
             "13:00",
             "14:00",
-            "public"
+            "lane"
           ],
           [
             "19:40",
@@ -4124,7 +4124,7 @@
           [
             "07:45",
             "08:55",
-            "public"
+            "lane"
           ]
         ]
       },
