@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T17:47:35.628Z",
+  "generated": "2026-12-05T17:50:15.409Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-05",
+  "nextScrapeDate": "2026-12-06",
   "count": 100,
   "pools": [
     {
@@ -890,7 +890,7 @@
         ]
       },
       "periodStart": "2026-09-21",
-      "periodEnd": "2026-12-18"
+      "periodEnd": "2026-12-11"
     },
     {
       "slug": "piscine-du-cegep-du-vieux-montreal",
