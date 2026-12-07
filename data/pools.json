@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05T17:50:15.409Z",
+  "generated": "2026-12-07T22:35:57.511Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-06",
+  "nextScrapeDate": "2026-12-08",
   "count": 100,
   "pools": [
     {
@@ -372,9 +372,19 @@
             "public"
           ],
           [
+            "14:00",
+            "15:25",
+            "adult"
+          ],
+          [
             "15:30",
             "16:55",
             "public"
+          ],
+          [
+            "15:30",
+            "16:55",
+            "lane"
           ]
         ],
         "mon": [
@@ -551,7 +561,7 @@
         ]
       },
       "periodStart": "2026-08-31",
-      "periodEnd": "2026-12-23"
+      "periodEnd": "2026-12-20"
     },
     {
       "slug": "complexe-aquatique-de-saint-leonard",
@@ -1017,11 +1027,6 @@
             "14:30",
             "15:55",
             "public"
-          ],
-          [
-            "16:00",
-            "16:55",
-            "adult"
           ]
         ],
         "mon": [
@@ -1195,13 +1200,7 @@
       "lng": -73.63323879772682,
       "indoor": true,
       "schedule": {
-        "sun": [
-          [
-            "12:00",
-            "16:25",
-            "public"
-          ]
-        ],
+        "sun": [],
         "mon": [
           [
             "09:00",
@@ -1255,23 +1254,12 @@
             "09:00",
             "15:55",
             "public"
-          ],
-          [
-            "20:00",
-            "21:55",
-            "public"
           ]
         ],
-        "sat": [
-          [
-            "12:00",
-            "16:25",
-            "public"
-          ]
-        ]
+        "sat": []
       },
-      "periodStart": "2026-11-30",
-      "periodEnd": "2026-12-06"
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13"
     },
     {
       "slug": "piscine-du-complexe-sportif-de-lecole-secondaire-danjou",
@@ -3081,7 +3069,7 @@
         ]
       },
       "periodStart": "2026-08-31",
-      "periodEnd": "2026-12-23"
+      "periodEnd": "2026-12-20"
     },
     {
       "slug": "piscine-pierre-lorange",
