@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T22:35:57.511Z",
+  "generated": "2026-12-08T21:12:46.197Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-08",
+  "nextScrapeDate": "2026-12-09",
   "count": 100,
   "pools": [
     {
@@ -108,7 +108,7 @@
         ]
       },
       "periodStart": "2026-08-29",
-      "periodEnd": "2026-12-20"
+      "periodEnd": "2026-12-19"
     },
     {
       "slug": "bain-morgan",
@@ -3551,7 +3551,7 @@
         ]
       },
       "periodStart": "2026-09-08",
-      "periodEnd": "2026-12-20"
+      "periodEnd": "2026-12-19"
     },
     {
       "slug": "piscine-saint-roch",
