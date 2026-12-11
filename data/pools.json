@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T21:12:46.197Z",
+  "generated": "2026-12-11T02:23:58.538Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-09",
+  "nextScrapeDate": "2026-12-11",
   "count": 100,
   "pools": [
     {
@@ -2978,18 +2978,7 @@
       "lng": -73.595401,
       "indoor": true,
       "schedule": {
-        "sun": [
-          [
-            "13:30",
-            "15:25",
-            "public"
-          ],
-          [
-            "15:30",
-            "16:55",
-            "adult"
-          ]
-        ],
+        "sun": [],
         "mon": [
           [
             "15:00",
