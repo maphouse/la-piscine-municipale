@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T02:23:58.538Z",
+  "generated": "2026-12-12T02:15:55.898Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-11",
+  "nextScrapeDate": "2026-12-12",
   "count": 100,
   "pools": [
     {
@@ -3731,7 +3731,7 @@
         ]
       },
       "periodStart": "2026-09-26",
-      "periodEnd": "2026-12-23"
+      "periodEnd": "2026-12-22"
     },
     {
       "slug": "piscine-sophie-barat",
