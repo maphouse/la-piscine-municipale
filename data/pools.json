@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13T00:58:13.107Z",
+  "generated": "2026-12-14T00:38:21.456Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-13",
+  "nextScrapeDate": "2026-12-14",
   "count": 100,
   "pools": [
     {
@@ -942,67 +942,14 @@
       "schedule": {
         "sun": [],
         "mon": [],
-        "tue": [
-          [
-            "17:30",
-            "21:00",
-            "adult"
-          ],
-          [
-            "19:00",
-            "20:00",
-            "public"
-          ]
-        ],
-        "wed": [
-          [
-            "17:30",
-            "21:00",
-            "adult"
-          ],
-          [
-            "19:00",
-            "20:00",
-            "public"
-          ]
-        ],
-        "thu": [
-          [
-            "17:30",
-            "21:00",
-            "adult"
-          ],
-          [
-            "19:00",
-            "20:00",
-            "public"
-          ]
-        ],
-        "fri": [
-          [
-            "17:30",
-            "21:00",
-            "adult"
-          ],
-          [
-            "19:00",
-            "20:00",
-            "public"
-          ]
-        ],
-        "sat": [
-          [
-            "13:00",
-            "16:30",
-            "adult"
-          ],
-          [
-            "13:00",
-            "15:00",
-            "public"
-          ]
-        ]
+        "tue": [],
+        "wed": [],
+        "thu": [],
+        "fri": [],
+        "sat": []
       },
+      "scheduleUnavailable": true,
+      "noUpcomingHours": true,
       "periodStart": "2026-08-18",
       "periodEnd": "2026-12-12"
     },
@@ -1057,6 +1004,11 @@
             "14:30",
             "15:55",
             "public"
+          ],
+          [
+            "16:00",
+            "16:55",
+            "adult"
           ]
         ],
         "mon": [
