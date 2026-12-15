@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14T00:38:21.456Z",
+  "generated": "2026-12-15T06:16:07.707Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-14",
+  "nextScrapeDate": "2026-12-16",
   "count": 100,
   "pools": [
     {
@@ -142,42 +142,9 @@
             "public"
           ]
         ],
-        "tue": [
-          [
-            "09:00",
-            "10:55",
-            "public"
-          ],
-          [
-            "11:00",
-            "11:55",
-            "adult"
-          ]
-        ],
-        "wed": [
-          [
-            "14:00",
-            "15:55",
-            "adult"
-          ],
-          [
-            "16:00",
-            "18:55",
-            "public"
-          ]
-        ],
-        "thu": [
-          [
-            "09:00",
-            "10:55",
-            "public"
-          ],
-          [
-            "11:00",
-            "11:55",
-            "adult"
-          ]
-        ],
+        "tue": [],
+        "wed": [],
+        "thu": [],
         "fri": [
           [
             "14:00",
@@ -1182,11 +1149,17 @@
       "lng": -73.63323879772682,
       "indoor": true,
       "schedule": {
-        "sun": [],
+        "sun": [
+          [
+            "12:00",
+            "16:25",
+            "public"
+          ]
+        ],
         "mon": [
           [
             "09:00",
-            "15:55",
+            "13:55",
             "public"
           ],
           [
@@ -1236,12 +1209,23 @@
             "09:00",
             "15:55",
             "public"
+          ],
+          [
+            "20:00",
+            "21:55",
+            "public"
           ]
         ],
-        "sat": []
+        "sat": [
+          [
+            "12:00",
+            "16:25",
+            "public"
+          ]
+        ]
       },
-      "periodStart": "2026-12-07",
-      "periodEnd": "2026-12-13"
+      "periodStart": "2026-12-14",
+      "periodEnd": "2026-12-20"
     },
     {
       "slug": "piscine-du-complexe-sportif-de-lecole-secondaire-danjou",
@@ -2337,18 +2321,7 @@
             "adult"
           ]
         ],
-        "sat": [
-          [
-            "13:00",
-            "15:55",
-            "public"
-          ],
-          [
-            "16:00",
-            "16:55",
-            "adult"
-          ]
-        ]
+        "sat": []
       },
       "periodStart": "2026-09-12",
       "periodEnd": "2027-06-18"
@@ -2960,7 +2933,18 @@
       "lng": -73.595401,
       "indoor": true,
       "schedule": {
-        "sun": [],
+        "sun": [
+          [
+            "13:30",
+            "15:25",
+            "public"
+          ],
+          [
+            "15:30",
+            "16:55",
+            "adult"
+          ]
+        ],
         "mon": [
           [
             "15:00",
