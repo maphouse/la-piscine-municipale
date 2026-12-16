@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-15T06:16:07.707Z",
+  "generated": "2026-12-16T19:21:23.525Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-16",
-  "count": 100,
+  "nextScrapeDate": "2026-12-17",
+  "count": 99,
   "pools": [
     {
       "slug": "bain-emard",
@@ -332,98 +332,10 @@
       "lng": -73.58232,
       "indoor": true,
       "schedule": {
-        "sun": [
-          [
-            "12:30",
-            "13:55",
-            "public"
-          ],
-          [
-            "14:00",
-            "15:25",
-            "adult"
-          ],
-          [
-            "15:30",
-            "16:55",
-            "public"
-          ],
-          [
-            "15:30",
-            "16:55",
-            "lane"
-          ]
-        ],
-        "mon": [
-          [
-            "07:00",
-            "11:55",
-            "lane"
-          ],
-          [
-            "11:00",
-            "11:55",
-            "public"
-          ],
-          [
-            "13:00",
-            "15:55",
-            "adult"
-          ],
-          [
-            "16:00",
-            "16:55",
-            "public"
-          ],
-          [
-            "19:00",
-            "20:25",
-            "public"
-          ],
-          [
-            "20:30",
-            "21:55",
-            "adult"
-          ]
-        ],
-        "tue": [
-          [
-            "10:00",
-            "11:55",
-            "lane"
-          ],
-          [
-            "13:00",
-            "15:55",
-            "adult"
-          ],
-          [
-            "16:00",
-            "16:55",
-            "public"
-          ],
-          [
-            "19:00",
-            "20:25",
-            "public"
-          ],
-          [
-            "20:30",
-            "21:55",
-            "adult"
-          ]
-        ],
+        "sun": [],
+        "mon": [],
+        "tue": [],
         "wed": [
-          [
-            "07:00",
-            "11:55",
-            "lane"
-          ],
-          [
-            "11:00",
-            "11:55",
-            "public"
-          ],
           [
             "13:00",
             "15:55",
@@ -504,28 +416,7 @@
             "adult"
           ]
         ],
-        "sat": [
-          [
-            "12:30",
-            "13:55",
-            "public"
-          ],
-          [
-            "14:00",
-            "15:25",
-            "adult"
-          ],
-          [
-            "15:30",
-            "16:55",
-            "public"
-          ],
-          [
-            "15:30",
-            "16:55",
-            "lane"
-          ]
-        ]
+        "sat": []
       },
       "periodStart": "2026-08-31",
       "periodEnd": "2026-12-20"
@@ -917,8 +808,8 @@
       },
       "scheduleUnavailable": true,
       "noUpcomingHours": true,
-      "periodStart": "2026-08-18",
-      "periodEnd": "2026-12-12"
+      "periodStart": "2027-01-05",
+      "periodEnd": "2027-05-29"
     },
     {
       "slug": "piscine-du-centre-du-plateau",
@@ -1225,37 +1116,6 @@
         ]
       },
       "periodStart": "2026-12-14",
-      "periodEnd": "2026-12-20"
-    },
-    {
-      "slug": "piscine-du-complexe-sportif-de-lecole-secondaire-danjou",
-      "name": "Piscine du Complexe sportif de l'école secondaire d'Anjou",
-      "url": "https://montreal.ca/lieux/piscine-du-complexe-sportif-de-lecole-secondaire-danjou",
-      "lat": 45.602617349317,
-      "lng": -73.540687986112,
-      "indoor": true,
-      "schedule": {
-        "sun": [
-          [
-            "14:00",
-            "15:00",
-            "public"
-          ]
-        ],
-        "mon": [],
-        "tue": [],
-        "wed": [],
-        "thu": [],
-        "fri": [],
-        "sat": [
-          [
-            "14:00",
-            "15:00",
-            "public"
-          ]
-        ]
-      },
-      "periodStart": "2026-09-19",
       "periodEnd": "2026-12-20"
     },
     {
