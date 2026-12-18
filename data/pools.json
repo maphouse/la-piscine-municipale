@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T15:40:51.176Z",
+  "generated": "2026-12-18T15:39:31.814Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-18",
+  "nextScrapeDate": "2026-12-19",
   "count": 99,
   "pools": [
     {
@@ -357,33 +357,7 @@
         "mon": [],
         "tue": [],
         "wed": [],
-        "thu": [
-          [
-            "10:00",
-            "11:55",
-            "lane"
-          ],
-          [
-            "13:00",
-            "15:55",
-            "adult"
-          ],
-          [
-            "16:00",
-            "16:55",
-            "public"
-          ],
-          [
-            "19:00",
-            "20:25",
-            "public"
-          ],
-          [
-            "20:30",
-            "21:55",
-            "adult"
-          ]
-        ],
+        "thu": [],
         "fri": [
           [
             "07:00",
@@ -669,7 +643,7 @@
         ]
       },
       "periodStart": "2026-08-12",
-      "periodEnd": "2027-06-18"
+      "periodEnd": "2026-12-18"
     },
     {
       "slug": "piscine-communautaire-notre-dame-de-grace",
