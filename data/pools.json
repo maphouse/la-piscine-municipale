@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24T16:12:25.728Z",
+  "generated": "2026-12-25T16:19:20.737Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-25",
+  "nextScrapeDate": "2026-12-26",
   "count": 99,
   "pools": [
     {
@@ -2376,8 +2376,8 @@
       },
       "scheduleUnavailable": true,
       "noUpcomingHours": true,
-      "periodStart": "2026-09-16",
-      "periodEnd": "2026-12-23"
+      "periodStart": "2026-12-27",
+      "periodEnd": "2027-01-04"
     },
     {
       "slug": "piscine-maisonneuve-du-parc-francine-leger",
@@ -2655,25 +2655,15 @@
         "tue": [
           [
             "12:00",
-            "13:25",
-            "adult"
-          ],
-          [
-            "13:30",
             "15:25",
-            "public"
+            "adult"
           ]
         ],
         "wed": [
           [
             "12:00",
-            "13:25",
-            "adult"
-          ],
-          [
-            "13:30",
             "15:25",
-            "public"
+            "adult"
           ],
           [
             "17:00",
@@ -2684,19 +2674,14 @@
         "thu": [
           [
             "12:00",
-            "13:25",
-            "adult"
-          ],
-          [
-            "13:30",
             "15:25",
-            "public"
+            "adult"
           ]
         ],
         "fri": [],
         "sat": []
       },
-      "periodStart": "2026-12-22",
+      "periodStart": "2026-12-25",
       "periodEnd": "2027-01-03"
     },
     {
@@ -3065,8 +3050,8 @@
       },
       "scheduleUnavailable": true,
       "noUpcomingHours": true,
-      "periodStart": "2026-09-26",
-      "periodEnd": "2026-12-22"
+      "periodStart": "2026-12-27",
+      "periodEnd": "2027-12-27"
     },
     {
       "slug": "piscine-sophie-barat",
