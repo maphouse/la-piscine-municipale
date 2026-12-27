@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-26T15:34:20.742Z",
+  "generated": "2026-12-27T15:56:25.425Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-27",
+  "nextScrapeDate": "2026-12-28",
   "count": 99,
   "pools": [
     {
@@ -2356,16 +2356,58 @@
       "lng": -73.577898,
       "indoor": true,
       "schedule": {
-        "sun": [],
-        "mon": [],
-        "tue": [],
-        "wed": [],
+        "sun": [
+          [
+            "12:00",
+            "13:25",
+            "lane"
+          ],
+          [
+            "13:30",
+            "16:30",
+            "public"
+          ]
+        ],
+        "mon": [
+          [
+            "12:00",
+            "13:25",
+            "lane"
+          ],
+          [
+            "13:30",
+            "16:30",
+            "public"
+          ]
+        ],
+        "tue": [
+          [
+            "12:00",
+            "13:25",
+            "lane"
+          ],
+          [
+            "13:30",
+            "16:30",
+            "public"
+          ]
+        ],
+        "wed": [
+          [
+            "12:00",
+            "13:25",
+            "lane"
+          ],
+          [
+            "13:30",
+            "16:30",
+            "public"
+          ]
+        ],
         "thu": [],
         "fri": [],
         "sat": []
       },
-      "scheduleUnavailable": true,
-      "noUpcomingHours": true,
       "periodStart": "2026-12-27",
       "periodEnd": "2027-01-04"
     },
@@ -3025,7 +3067,18 @@
       "lng": -73.578789,
       "indoor": true,
       "schedule": {
-        "sun": [],
+        "sun": [
+          [
+            "12:00",
+            "15:30",
+            "public"
+          ],
+          [
+            "15:30",
+            "16:30",
+            "lane"
+          ]
+        ],
         "mon": [],
         "tue": [],
         "wed": [],
@@ -3033,8 +3086,6 @@
         "fri": [],
         "sat": []
       },
-      "scheduleUnavailable": true,
-      "noUpcomingHours": true,
       "periodStart": "2026-12-27",
       "periodEnd": "2027-12-27"
     },
