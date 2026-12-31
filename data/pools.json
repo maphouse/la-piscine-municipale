@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T18:52:54.343Z",
+  "generated": "2026-12-31T17:01:52.583Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2026-12-31",
+  "nextScrapeDate": "2027-01-01",
   "count": 99,
   "pools": [
     {
@@ -189,98 +189,16 @@
       "lng": -73.579088029757,
       "indoor": true,
       "schedule": {
-        "sun": [
-          [
-            "09:00",
-            "10:30",
-            "adult"
-          ],
-          [
-            "11:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "adult"
-          ]
-        ],
-        "mon": [
-          [
-            "09:00",
-            "10:30",
-            "adult"
-          ],
-          [
-            "11:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "adult"
-          ]
-        ],
-        "tue": [
-          [
-            "09:00",
-            "10:30",
-            "adult"
-          ],
-          [
-            "11:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "adult"
-          ],
-          [
-            "17:00",
-            "20:00",
-            "public"
-          ],
-          [
-            "20:00",
-            "21:30",
-            "adult"
-          ]
-        ],
-        "wed": [
-          [
-            "09:00",
-            "10:30",
-            "adult"
-          ],
-          [
-            "11:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "adult"
-          ],
-          [
-            "17:00",
-            "20:00",
-            "public"
-          ],
-          [
-            "20:00",
-            "21:30",
-            "adult"
-          ]
-        ],
+        "sun": [],
+        "mon": [],
+        "tue": [],
+        "wed": [],
         "thu": [],
         "fri": [],
         "sat": []
       },
+      "scheduleUnavailable": true,
+      "noUpcomingHours": true,
       "periodStart": "2026-12-21",
       "periodEnd": "2026-12-30"
     },
@@ -3035,8 +2953,8 @@
       },
       "scheduleUnavailable": true,
       "noUpcomingHours": true,
-      "periodStart": "2026-12-27",
-      "periodEnd": "2026-12-27"
+      "periodStart": "2027-01-03",
+      "periodEnd": "2027-01-09"
     },
     {
       "slug": "piscine-sophie-barat",
