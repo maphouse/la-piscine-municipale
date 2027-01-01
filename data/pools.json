@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31T17:01:52.583Z",
+  "generated": "2027-01-01T17:10:05.092Z",
   "source": "https://montreal.ca (City of Montreal pool pages)",
   "timezone": "America/Toronto",
-  "nextScrapeDate": "2027-01-01",
+  "nextScrapeDate": "2027-01-02",
   "count": 99,
   "pools": [
     {
@@ -199,8 +199,8 @@
       },
       "scheduleUnavailable": true,
       "noUpcomingHours": true,
-      "periodStart": "2026-12-21",
-      "periodEnd": "2026-12-30"
+      "periodStart": "2027-01-03",
+      "periodEnd": "2027-01-22"
     },
     {
       "slug": "complexe-aquatique-de-rosemont",
@@ -2602,32 +2602,12 @@
       "schedule": {
         "sun": [
           [
-            "13:00",
-            "15:00",
-            "public"
-          ],
-          [
-            "15:00",
-            "16:00",
-            "public"
-          ],
-          [
             "16:00",
             "17:00",
             "adult"
           ]
         ],
         "mon": [
-          [
-            "13:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "public"
-          ],
           [
             "17:00",
             "18:00",
@@ -2636,16 +2616,6 @@
         ],
         "tue": [
           [
-            "13:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "public"
-          ],
-          [
             "17:00",
             "18:00",
             "adult"
@@ -2653,35 +2623,14 @@
         ],
         "wed": [
           [
-            "10:00",
-            "16:00",
-            "public"
-          ],
-          [
-            "16:00",
-            "17:00",
-            "public"
-          ],
-          [
             "17:00",
             "18:00",
             "adult"
           ]
         ],
-        "thu": [
-          [
-            "10:00",
-            "15:00",
-            "public"
-          ]
-        ],
+        "thu": [],
         "fri": [],
         "sat": [
-          [
-            "10:00",
-            "14:00",
-            "public"
-          ],
           [
             "14:00",
             "15:00",
